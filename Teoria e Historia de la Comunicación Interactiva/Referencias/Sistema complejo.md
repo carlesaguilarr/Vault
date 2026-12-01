@@ -1,0 +1,6 @@
+Realidad formada por múltiples elementos **interconectados e interdependientes** que se influyen mutuamente y deben comprenderse como un todo (**holístico, ecológico y [[Concepción sistémica|sistémico]]** son sinónimos), frente al **cartesianismo** y el mecanicismo de René Descartes, que fragmentan en partes aisladas.
+
+- **Rasgos clave**: carácter no lineal y cualitativo (**el todo es más que la suma de las partes**, [[Propiedades emergentes|propiedades emergentes]]), **capacidad de autoorganización** cuando un elemento cambia o falla y capacidad de aprendizaje (software de reconocimiento de patrones, IA).
+- **Ámbitos**: se manifiesta en la **ecología** (equilibrio alterado por los conejos en Australia), la **economía** (efecto contagio de la crisis de 2008), las **redes sociales** (la ola en México 1986) y el conocimiento científico (**Blaise Pascal**, **Marvin Minsky** y la [[Transdisciplinariedad|transdisciplinariedad]] de **Edgar Morin**).
+
+*Aparece en:* [[0 Introducción a la Comunicación Interactiva]], [[8 Procesos de comunicación en el Internet Social]], [[9 Actores de la comunicación en Internet]], [[10 Apple - el talento para comercializar la innovación]], [[11 Inteligencia Artificial - Peligros y oportunidades]].

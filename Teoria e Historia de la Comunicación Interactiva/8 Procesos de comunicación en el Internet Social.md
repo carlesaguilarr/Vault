@@ -68,11 +68,87 @@ La [[Transparencia digital|transparencia]] está inscrita en el ADN de Internet 
 # Recomendación social y economía de la atención
 
 ### Recomendación social
-- La [[Recomendación social|recomendación social]] está presente en **Amazon** (sugerencia de productos comprados por otros usuarios), en las redes sociales (recomendación de amigos de amigos o «personas que quizá conozcas») o en **Spotify** (descubrimiento de nueva música).
-- Funciona mediante **algoritmos de recomendación** y sistemas de etiquetado (***tags*** o etiquetas que clasifican elementos como el estilo musical, la batería, la guitarra o el estilo vocal para relacionar contenidos afines).
+- La [[Recomendación social|recomendación social]] está presente en **Amazon** (sugerencia de productos comprados por otros usuarios), en las redes sociales (recomendación de amigos de amigos o «personas que quizá conozcas»), en **YouTube** o en **Spotify** y **Apple Music** (descubrimiento de nueva música).
+- **Cómo funciona**:
+	- **Etiquetado manual (*tags*) y experiencia de compra**: se asignan etiquetas (*tags*) a cada producto o canción (estilo musical, batería, guitarra, estilo vocal) o se cruza el historial previo de compradores (*«los que compraron este producto también compraron...»*).
+	- **Software de reconocimiento de patrones**: software automático con **[[Propiedades emergentes|propiedades emergentes]]** (capaz de aprender por sí solo a partir de regularidades) que identifica rasgos coincidentes entre distintos productos —por ejemplo, recomendar a quien escucha a los Beatles una banda pop de 2015 con instrumentación y estilo similares—.
+- **Raíz social e imitativa**: la recomendación social se apoya en que los seres humanos tendemos por naturaleza a **imitarnos y copiarnos** unos a otros (modas, coches, ideologías), porque toda comunicación es inherentemente social.
 - **Finalidad**: retener al usuario más tiempo en la plataforma, lograr que consuma más contenidos, compre más productos y se exponga a más publicidad.
 
 ### Economía de la atención
 - La [[Economía de la atención|economía de la atención]] parte de la definición clásica de **economía** como la **gestión de los recursos escasos** (tradicionalmente el dinero y la riqueza tienen un límite y deben administrarse para obtener el mayor rendimiento posible).
 - En la sociedad digital, **la atención es hoy en día un recurso escaso** (un bien escaso) porque compite con un flujo constante de estímulos digitales: correos electrónicos, notificaciones y «corazoncitos» en Instagram, recomendaciones de Spotify, videojuegos y series en *streaming*.
+- **La «trampa» de los servicios gratuitos**: cuando recibimos un servicio gratuito (televisión tradicional, Instagram, búsquedas en Google), en realidad **no es gratis**: pagamos con nuestra **atención a la publicidad** (permeabilidad publicitaria) y con nuestros **datos personales** ([[Big Data]]).
 - **Cambios en los hábitos de consumo**: el consumo audiovisual deja de ser principalmente familiar (la televisión tradicional, reducida hoy a citas puntuales compartidas como el fútbol) para volverse **individual** y fragmentado mediante el ***multitasking*** (combinar a la vez un videojuego con Netflix o Spotify). Tanto las plataformas sociales como los videojuegos —que exigen atención continua— compiten intensamente por capturar y retener este recurso limitado.
+
+---
+# Gatekeeping digital y espiral del silencio
+
+El ***[[Gatekeeper|gatekeeping]]*** (guardián de la puerta, filtro, selección y orientación) está presente en todos los medios interactivos: buscadores, redes sociales e incluso videojuegos. Todos seleccionan una parte de la realidad según una línea editorial o un algoritmo.
+
+- **Instagram frente a TikTok**:
+	- **Instagram** muestra principalmente contenidos de cuentas que el usuario elige seguir, complementados con recomendaciones algorítmicas (sobre todo al agotarse el *feed*).
+	- **TikTok** actúa como un *gatekeeper* mucho más extremo y personalizado apoyado en inteligencia artificial: su pantalla principal se compone casi íntegramente de cuentas que el usuario no sigue, aprende a gran velocidad, filtra términos de búsqueda y puede aplicar sesgos o advertencias en contenidos políticos (por ejemplo, alertas de posible falsedad o límites al reenvío).
+- **Relación con la [[Espiral del Silencio|espiral del silencio]]**: tanto las encuestas electorales sesgadas (como los sondeos del CIS que inducen el efecto de «subirse al carro ganador») como los algoritmos de buscadores y redes sociales moldean la percepción del clima de opinión dominante.
+- **El gran desengaño digital**: cuando apareció **Google** (hacia 2001-2002), prometía bajo el lema *Don't be evil* («pórtate bien») ofrecer resultados objetivos y neutrales ordenados por mérito. Sin embargo, los algoritmos **no son objetivos ni neutrales**: construyen una versión interesada de la realidad para cada usuario.
+
+---
+# La desaparición del punto medio
+
+La **personalización algorítmica** de los contenidos provoca que cada persona consuma exclusivamente aquello que confirma sus gustos, opiniones y prejuicios previos.
+
+- **Contraste con el servicio público**: en los medios tradicionales (como una televisión pública) existía el ideal de ofrecer una realidad compleja y plural; de modo parecido, espacios como la universidad pública o la sanidad pública nos obligan a convivir con personas diferentes.
+- **Consecuencia política y social**: aunque las personas siempre han tendido a juntarse con afines ([[Homofilia|homofilia]]), las redes sociales y buscadores personalizados acentúan ese encierro. Al dejar de exponernos a ideas distintas, **profundizamos en lo que ya somos** y la energía política se desplaza hacia los **extremos** (cada vez más a la izquierda o a la derecha), haciendo desaparecer el punto medio.
+
+> [!info] Datillo
+> **Ejemplo de Google Maps personalizado**: si Google sabe por tu historial que te gustan las apuestas, al viajar a EE. UU. te sugerirá Las Vegas; si sabe que buscas información sobre cannabis, en Ámsterdam destacará los *coffee shops* y ocultará las librerías (aunque tengan cafetería). Así la personalización limita nuestra libertad de descubrir cosas nuevas.
+
+---
+# Los sistemas complejos y el pensamiento holístico
+
+### Qué es un sistema complejo
+Un **[[Sistema complejo|sistema complejo]]** interpreta la realidad como un **todo interconectado e interdependiente**, donde los elementos se influyen mutuamente en lugar de analizarse de manera aislada.
+- **Sinónimos clave**: **holístico** (del griego *holo*, «todo»), **ecológico** y **[[Concepción sistémica|sistémico]]**.
+- **Frente al cartesianismo y el mecanicismo**: el método científico de **René Descartes** (siglos XVII-XVIII) dividía los procesos en partes separadas para simplificarlos y estudiarlos uno a uno. Aunque útil para analizar cada componente, falla al ignorar la visión de conjunto y las interrelaciones entre las partes.
+- **[[Propiedades emergentes|Emergencia]] y no linealidad**: en un sistema complejo **el todo es más que la suma de las partes**. No responde a la matemática lineal exacta ($2 + 2$ no son $4$, puede ser $5$), sino a un salto **cualitativo** que nace de la interacción del conjunto.
+- **Autoorganización y aprendizaje**: cuando un elemento falla o desaparece, el sistema se reequilibra y reorganiza. Los sistemas complejos también pueden aprender de forma imprevisible, como ocurre en el **software de reconocimiento de patrones** y en la **inteligencia artificial** (donde ni sus propios creadores pueden prever siempre cómo llegan a un resultado).
+
+> [!quote] Sistemas emergentes
+> *«En los sistemas emergentes tú influyes a tu vecino y tu vecino te influye a ti. Todos los sistemas emergentes se construyen a través de este tipo de retroalimentación, las conexiones bidireccionales que promueven un aprendizaje a nivel superior».* (Steven Johnson, citado en clase)
+
+### Ejemplos de sistemas complejos
+- **Ecología**: seres humanos, animales, plantas, atmósfera y tierra forman un equilibrio interdependiente. Cuando los británicos llevaron **conejos a Australia**, al no existir depredadores naturales se multiplicaron de forma descontrolada y arrasaron cultivos; del mismo modo, la extinción de una sola especie vegetal genera un **riesgo sistémico** en toda la cadena trófica.
+- **Economía**: trabajadores, empresas, gobiernos y bancos están interconectados por el crédito. En la **crisis de 2008**, la quiebra de un banco estadounidense contagió a todo el sistema financiero al dejar sin liquidez a las entidades interrelacionadas.
+- **Redes sociales e infraestructuras**: tanto las redes presenciales como su traslación digital (el grupo de WhatsApp de clase) generan dinámicas de conjunto que no dependen de un único individuo —como un **fallo sistémico** ferroviario o **la ola** nacida en los estadios del Mundial de México 1986, coordinada sin planificación central—.
+
+### Complejidad aplicada al conocimiento y la ciencia
+- **Blaise Pascal**: contemporáneo de Descartes, formuló la interdependencia entre el todo y las partes (aplicable incluso al redactar un trabajo universitario: cada epígrafe particular debe mantener sentido en relación con el conjunto).
+
+> [!quote] Blaise Pascal
+> *«Siendo todas las cosas causadas y causantes, ayudadas y ayudantes, mediatas e inmediatas, y estando todas unidas por un lazo natural e insensible que vincula las más alejadas y las más diversas, sostengo que es imposible conocer las partes sin conocer el todo, así como conocer el todo sin conocer las partes».*
+
+- **Marvin Minsky (citado por Resnick)**: comprender algo de una sola manera produce un conocimiento frágil; hacen falta al menos dos perspectivas distintas para alcanzar una comprensión más rica y global.
+- **Edgar Morin y la [[Transdisciplinariedad|transdisciplinariedad]]**: frente a la hiperespecialización que divide el saber en compartimentos estancos (bachillerato científico frente a humanístico, facultades separadas), Morin propone unir disciplinas —matemáticas, física y biología con filosofía, ética, sociología y psicología— tendiendo puentes entre «lo humano a nivel biofísico con lo antropológico-social y lo psicológico-mitológico».
+	- **Referentes del enfoque integrador**: **Aristóteles**, **Leonardo da Vinci** (artista e ingeniero), el **«cruce de caminos» entre tecnología y humanidades** (presentación del iPad de Apple) y la filosofía del grado en Comunicación Interactiva.
+	- **Crítica a la especialización funcionalista**: reducir al ser humano a un esquema estímulo-respuesta ([[Funcionalismo|funcionalismo]], perro de Pávlov en psicología) o tratar a un paciente como un simple objeto mecánico —el ejemplo del traumatólogo que actúa como un «fontanero» (*lampista*) afirmando que la operación está bien soldada pese al dolor del paciente— niega su complejidad y dignidad única.
+- **Conocimiento inagotable y límites de la IA**: desde una mirada holística, ningún tema se agota nunca (por eso dos TFG sobre el mismo tema siempre serán distintos y la ciencia avanza refutando teorías anteriores). Frente a esto, la inteligencia artificial tiene sesgos y no admite **lo cualitativo** ni el «latido humano»: como señala **Byung-Chul Han**, cuando las máquinas generan mensajes sin alma producen **«comida para fantasmas»**.
+- **Raíz oriental**: el pensamiento de Oriente (como las *Upanishads*) es esencialmente complejo y sistémico.
+
+---
+# La lucha entre lo global y lo local
+
+El sociólogo **George Ritzer** (*La globalización de la nada*, 2006) analiza la tensión entre la globalización y las culturas locales. Si toda innovación cultural surge de lo local, la globalización corre el riesgo de desencadenar una crisis creativa al eliminar los rasgos diferenciales.
+
+> [!info] **Concepto de «nada» (George Ritzer, 2006)**
+> *«Una forma social que está por lo general centralmente concebida, controlada y comparativamente desprovista de contenido sustancial distintivo».*
+
+La oposición entre **«Algo»** y **«Nada»** resume la tesis de la [[Globalización de la nada|globalización de la nada]]:
+
+| **Algo** (local) | **Nada** (global) |
+| :--- | :--- |
+| Único | Genérico (sustituible) |
+| Lazos geográficos locales | Carencia de lazos locales |
+| Específico de una época | Intemporal |
+| Humanizado | Deshumanizado |
+| Encantado | Desencantado |
+

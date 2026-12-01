@@ -4,4 +4,4 @@ Corriente intelectual —hija del [[Pragmatismo|pragmatismo]] estadounidense— 
 - **Predictibilidad frente a complejidad**: asume que la conducta humana es **previsible y manipulable**, negando que las personas somos complejas, tenemos voluntad y somos imprevisibles.
 - Constituye una de las cuatro bases del «ADN» cultural de Internet.
 
-*Aparece en:* [[1 Los Medios de Masas]], [[7 Las culturas que influyen en cómo Internet es]].
+*Aparece en:* [[1 Los Medios de Masas]], [[7 Las culturas que influyen en cómo Internet es]], [[8 Procesos de comunicación en el Internet Social]], [[9 Actores de la comunicación en Internet]], [[12 Big data, vigilancia y ciberataques]].

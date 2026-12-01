@@ -4,4 +4,4 @@ Creación emblemática de la [[Cultura hacker|cultura hacker]], contrapuesta al 
 - **Analogía científica**: opera bajo el mismo esquema que la investigación universitaria tradicional: conocimiento de libre acceso y revisión pública por la comunidad ([[inter pares]]).
 - **Influencia industrial**: ha terminado influyendo incluso en grandes corporaciones tecnológicas como **Apple** o **Google**, que abren parte de su código a desarrolladores para enriquecer sus plataformas y servicios.
 
-*Aparece en:* [[6 La Cultura de Internet - la Cultura Hacker]], [[7 Las culturas que influyen en cómo Internet es]].
+*Aparece en:* [[6 La Cultura de Internet - la Cultura Hacker]], [[7 Las culturas que influyen en cómo Internet es]], [[9 Actores de la comunicación en Internet]].

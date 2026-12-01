@@ -6,4 +6,4 @@ Constituye una de las cuatro bases del «ADN» cultural de Internet por cuatro r
 - **Privilegio de lo técnico**: actitud práctica centrada en «cosas que funcionan» frente a la especulación filosófica y las humanidades.
 - **Cultura de la privacidad**: la lógica *«como no hago nada malo, que vean lo que quieran»* (simbolizada en las casas sin persianas) explica la tendencia hacia la «privacidad cero» y la vigilancia constante en las tecnológicas estadounidenses.
 
-*Aparece en:* [[7 Las culturas que influyen en cómo Internet es]].
+*Aparece en:* [[7 Las culturas que influyen en cómo Internet es]], [[12 Big data, vigilancia y ciberataques]].

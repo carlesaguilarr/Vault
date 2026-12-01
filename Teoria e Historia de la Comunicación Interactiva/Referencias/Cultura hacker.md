@@ -4,4 +4,4 @@ Conjunto de valores y creencias (en el sentido de Manuel Castells) surgido en el
 - **Principios**: aprendizaje lúdico (*learning by doing*), descentralización, espíritu **anarquista y antipoder**, gestión flexible del tiempo, meritocracia basada en el reconocimiento [[inter pares]] (*peer recognition*) e **innovación acumulativa** por recombinación (Pekka Himanen, 2001).
 - **Legado en Internet**: es una de las cuatro bases del ADN de la red y de la [[World Wide Web]], aportando los valores de **gratuidad**, **colaboración voluntaria** (Wikipedia), el [[Software libre|software libre]] y las redes *[[Peer-to-peer|peer-to-peer]]*.
 
-*Aparece en:* [[6 La Cultura de Internet - la Cultura Hacker]], [[7 Las culturas que influyen en cómo Internet es]].
+*Aparece en:* [[6 La Cultura de Internet - la Cultura Hacker]], [[7 Las culturas que influyen en cómo Internet es]], [[9 Actores de la comunicación en Internet]], [[10 Apple - el talento para comercializar la innovación]].

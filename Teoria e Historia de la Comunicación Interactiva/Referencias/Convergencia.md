@@ -7,4 +7,4 @@ Proceso **tecnológico, económico y regulatorio** iniciado hacia mediados de lo
 	- **Convergencia empresarial**: las compañías pasan del «monocultivo» a paquetes convergentes (las operadoras ofrecen telefonía, fibra, TV y *streaming*; Apple crea Apple TV).
 	- **Convergencia de dispositivos**: integración de cámara de fotos, cámara de vídeo, consola, ordenador y teléfono en un único aparato, el *smartphone* (hito del iPhone; *The One Device*).
 
-*Aparece en:* [[8 Procesos de comunicación en el Internet Social]].
+*Aparece en:* [[8 Procesos de comunicación en el Internet Social]], [[9 Actores de la comunicación en Internet]], [[10 Apple - el talento para comercializar la innovación]].

@@ -1,0 +1,45 @@
+# ¿Qué es la Comunicación Interactiva?
+
+> [!quote] Günther Anders (~1950)
+> *«No basta con transformar el mundo. Eso lo hacemos sin más. Eso sucede ampliamente incluso sin nuestro concurso. También tenemos que interpretar esa transformación. Y precisamente para transformarla. Para que el mundo no siga cambiando sin nosotros. Y no se transforme en un mundo sin nosotros».*
+
+La **Comunicación Interactiva** es una comunicación digital en la que la **interfaz** ocupa un papel central —desde una página web o una aplicación móvil (*iOS*, *apps*) hasta el salpicadero digital de un automóvil— y que se caracteriza por seis rasgos fundamentales:
+- **Papel central de la interfaz**: es el espacio de mediación y diálogo entre la persona y la tecnología.
+- **Usabilidad y experiencia de usuario (UX)**: facilidad, intuición y calidad de la interacción.
+- **Diseño**: importancia del color, la forma y la belleza en el producto interactivo.
+- **Siempre deja rastro**: toda interacción digital genera datos ([[Big Data]]).
+- **Usuario activo**: frente al espectador pasivo de los medios de masas tradicionales, el sujeto participa y decide.
+- **Contenido generado por los usuarios**: las personas producen, comparten y modifican mensajes.
+
+---
+# La Universidad y la separación entre ciencias y humanidades
+
+> [!quote] Jean Gebser
+> *«Para crear lo nuevo has de conocer lo viejo».*
+
+### Naturaleza de la Universidad
+- Institución creada en el **siglo XII** en Europa.
+- Se fundamenta en la **libertad de cátedra** y en una **mirada universal** orientada hacia las artes liberales.
+
+### La fractura a partir del siglo XVII
+- **Hasta el siglo XVII**, las ciencias puras (matemáticas, física, biología) y las humanidades (filosofía, arte) permanecían unidas en un mismo horizonte del saber.
+- **La Revolución Científica** separa ambos ámbitos en disciplinas estancas, generando como resultado una **mirada limitada, deshumanizada y parcial** de la realidad (que el enfoque contemporáneo de los [[Sistema complejo|sistemas complejos]] y la [[Transdisciplinariedad|transdisciplinariedad]] busca superar).
+
+---
+# Artes liberales frente a artes serviles
+
+Retomando la distinción clásica de **Tomás de Aquino**, el temario diferencia dos orientaciones complementarias del saber ([[Artes liberales y artes serviles]]):
+
+- **Artes liberales o libres**: *«Únicamente se llaman libres aquellas artes que están ordenadas al saber (...)»*. Buscan comprender el mundo y cultivar el pensamiento sin subordinarse únicamente a un fin utilitario inmediato.
+- **Artes serviles**: *«(...) Aquellas artes que están ordenadas, mediante el ejercicio de una actividad, al logro de un bien útil, se llaman “artes serviles”»*. Están orientadas a la ejecución técnica y a la producción práctica.
+
+---
+# Instrucción (especialización) frente a formación y el cruce de caminos
+
+El filósofo **Josef Pieper** establece una distinción paralela entre instruirse y formarse:
+
+- **Instrucción (especialización)**: *«se caracteriza porque se dirige a una parte especial del hombre y a un sector del mundo»*. Resuelve problemas concretos dentro de un campo acotado (el ingeniero, el matemático).
+- **Formación**: *«la formación tiene como fin la totalidad. Persona formada es aquella que sabe lo que pasa en el mundo tomado en su totalidad»*. Es propia de las humanidades y del enfoque integral de la Comunicación Interactiva.
+
+### El cruce de caminos y los estudios del valor añadido
+El plan de estudios de Comunicación Interactiva busca una **mirada holística y totalizadora** que combine **artes liberales** y **artes serviles**. Su metáfora visual es el **«cruce de caminos»** presentado por **Steve Jobs** en Apple: situarse en la intersección entre ***Technology*** (tecnología) y ***Liberal Arts*** (artes liberales / humanidades), uniendo la capacidad técnica con el diseño, la ética y el pensamiento humanístico para crear productos de alto **valor añadido**.
