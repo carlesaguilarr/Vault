@@ -11,7 +11,7 @@ La **[[Convergencia|convergencia]]** es un proceso **tecnológico**, **económic
 - **Causa regulatoria / legislativa — la liberalización de las telecomunicaciones**: en torno a 1995, la Unión Europea y los distintos gobiernos aprobaron leyes que pusieron fin a los **monopolios** (donde el operador único carecía de incentivos para mejorar precios, plazos o calidad) e introdujeron la **competencia** con la entrada de nuevos operadores (como Orange o Vodafone). Como consecuencia directa, **bajaron los precios y mejoró la eficiencia** de los servicios.
 
 ### Del monocultivo a la superposición de sectores
-Tal como mostraba el director del laboratorio de medios del MIT (*Massachusetts Institute of Technology*), tres sectores que en 1980 estaban claramente separados pasaron a superponerse:
+Tal como mostraba **Nicholas Negroponte**, director del laboratorio de medios del MIT (*Massachusetts Institute of Technology*), tres sectores que en 1980 estaban claramente separados pasaron a superponerse:
 - Empresas que antes practicaban el «monocultivo» de un único servicio pasaron a ofrecer paquetes convergentes: las operadoras de telecomunicaciones venden hoy telefonía móvil, telefonía fija, Internet de alta velocidad (fibra y wifi), televisión de pago y *streaming* (lo que llevó a Telefónica a fichar profesionales con experiencia en televisión).
 - A la inversa, compañías informáticas como **Apple** han entrado en los medios mediante servicios propios de producción y distribución audiovisual como **Apple TV**, mientras la informática impregna ya cualquier objeto o entorno cotidiano.
 
@@ -51,6 +51,7 @@ La [[Transparencia digital|transparencia]] está inscrita en el ADN de Internet 
 
 - **Transparencia y política (Byung-Chul Han)**: en el mundo digital, **la transparencia es posible, pero no es deseable**.
 - **Por qué no es deseable en política**: la democracia funciona como un contrato en el que los ciudadanos votan y depositan su confianza en unos gobernantes durante cuatro años con mecanismos de control; sin embargo, las negociaciones políticas (formar gobierno, pactar y aprobar una ley) no pueden hacerse a la vista permanente de todos. Por tanto, aunque la transparencia total sea técnicamente posible, no resulta necesaria ni deseable.
+	- *Ejemplo de clase (el correo del primer ministro en Dinamarca)*: cuando se habilitó el acceso público al correo electrónico oficial del primer ministro, el efecto real fue una **transparencia aparente**: sabiendo que todo lo escrito allí es público, el político simplemente utiliza un correo privado alternativo para las negociaciones reales.
 
 ---
 # Plataformas, usuarios y periodismo ciudadano
@@ -61,7 +62,7 @@ La [[Transparencia digital|transparencia]] está inscrita en el ADN de Internet 
 	- Los **viejos medios** (periódicos tradicionales) están presentes en Internet, pero conservan su **filosofía unidireccional** anterior.
 - **El [[Periodismo ciudadano|periodismo ciudadano]] (hacia 2004)**:
 	- Movimiento que planteaba que la bidireccionalidad de Internet transformaría el periodismo: las aportaciones de lectores expertos —que a menudo conocían un tema mucho mejor que el periodista que le había dedicado solo unas horas o días— permitirían corregir y enriquecer continuamente las noticias, siguiendo una lógica similar a **Wikipedia**.
-	- En la práctica no prosperó: los diarios tradicionales (como *El País* o *La Vanguardia*) ignoraron las sugerencias en los comentarios y siguieron funcionando como viejos medios unidireccionales.
+	- En la práctica no prosperó: los diarios tradicionales (como *El País* o *La Vanguardia*) ignoraron las sugerencias en los comentarios y siguieron funcionando como viejos medios unidireccionales (el profesor relató que señaló varias veces errores factuales en los comentarios de *El País* sin que el periódico los corrigiera jamás en el texto).
 - **¿Es posible una «huelga de Internet»? (Byung-Chul Han)**: si todos los usuarios dejaran de entrar o publicar en Instagram o TikTok durante un solo día, sería un golpe devastador para estas compañías. Sin embargo, siguiendo a **Byung-Chul Han**, en el **[[Enjambre digital|enjambre digital]]** —formado por individuos aislados— resulta prácticamente imposible ponerse todos de acuerdo para emprender una acción colectiva de ese alcance.
 
 ---
@@ -77,9 +78,9 @@ La [[Transparencia digital|transparencia]] está inscrita en el ADN de Internet 
 
 ### Economía de la atención
 - La [[Economía de la atención|economía de la atención]] parte de la definición clásica de **economía** como la **gestión de los recursos escasos** (tradicionalmente el dinero y la riqueza tienen un límite y deben administrarse para obtener el mayor rendimiento posible).
-- En la sociedad digital, **la atención es hoy en día un recurso escaso** (un bien escaso) porque compite con un flujo constante de estímulos digitales: correos electrónicos, notificaciones y «corazoncitos» en Instagram, recomendaciones de Spotify, videojuegos y series en *streaming*.
+- En la sociedad digital, **la atención es hoy en día un recurso escaso** (un bien escaso) porque compite con un flujo constante de estímulos digitales: correos electrónicos, notificaciones y «corazoncitos» en Instagram, recomendaciones de Spotify, videojuegos y series en *streaming* (como subraya el profesor, *«conseguir que alguien mantenga la atención durante dos minutos es hoy un lujo»*).
 - **La «trampa» de los servicios gratuitos**: cuando recibimos un servicio gratuito (televisión tradicional, Instagram, búsquedas en Google), en realidad **no es gratis**: pagamos con nuestra **atención a la publicidad** (permeabilidad publicitaria) y con nuestros **datos personales** ([[Big Data]]).
-- **Cambios en los hábitos de consumo**: el consumo audiovisual deja de ser principalmente familiar (la televisión tradicional, reducida hoy a citas puntuales compartidas como el fútbol) para volverse **individual** y fragmentado mediante el ***multitasking*** (combinar a la vez un videojuego con Netflix o Spotify). Tanto las plataformas sociales como los videojuegos —que exigen atención continua— compiten intensamente por capturar y retener este recurso limitado.
+- **Cambios en los hábitos de consumo y formatos breves**: el consumo audiovisual deja de ser principalmente familiar (la televisión tradicional, reducida hoy a citas puntuales compartidas como el fútbol) para volverse **individual** y fragmentado mediante el ***multitasking*** (combinar a la vez un videojuego con Netflix o Spotify). Ante la dificultad de sostener la atención prolongada, triunfan los **vídeos cortos (TikTok, Reels)**, diseñados para enganchar de forma rápida y continua. Tanto las plataformas sociales como los videojuegos —que exigen atención continua— compiten intensamente por capturar y retener este recurso limitado.
 
 ---
 # Gatekeeping digital y espiral del silencio
@@ -151,4 +152,6 @@ La oposición entre **«Algo»** y **«Nada»** resume la tesis de la [[Globaliz
 | Específico de una época | Intemporal |
 | Humanizado | Deshumanizado |
 | Encantado | Desencantado |
+
+- *Ejemplos cotidianos*: la **«nada»** se refleja en franquicias internacionales y centros comerciales idénticos en cualquier país; la resistencia de **lo local («algo»)** reside en comercios con identidad propia como las **panaderías tradicionales de barrio** o monumentos irrepetibles como la **Sagrada Familia**.
 

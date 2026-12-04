@@ -3,11 +3,11 @@
 > [!quote] Günther Anders (~1950)
 > *«No basta con transformar el mundo. Eso lo hacemos sin más. Eso sucede ampliamente incluso sin nuestro concurso. También tenemos que interpretar esa transformación. Y precisamente para transformarla. Para que el mundo no siga cambiando sin nosotros. Y no se transforme en un mundo sin nosotros».*
 
-La **Comunicación Interactiva** es una comunicación digital en la que la **interfaz** ocupa un papel central —desde una página web o una aplicación móvil (*iOS*, *apps*) hasta el salpicadero digital de un automóvil— y que se caracteriza por seis rasgos fundamentales:
-- **Papel central de la interfaz**: es el espacio de mediación y diálogo entre la persona y la tecnología.
-- **Usabilidad y experiencia de usuario (UX)**: facilidad, intuición y calidad de la interacción.
-- **Diseño**: importancia del color, la forma y la belleza en el producto interactivo.
-- **Siempre deja rastro**: toda interacción digital genera datos ([[Big Data]]).
+La **Comunicación Interactiva** es una comunicación digital en la que la **interfaz** ocupa un papel central —desde una página web o una aplicación móvil (*iOS*, *apps*) hasta el salpicadero digital de un automóvil— y cuya dinámica de estudio en la asignatura consiste en **pensar y averiguar qué hay detrás de la apariencia**. Se caracteriza por seis rasgos fundamentales:
+- **Papel central de la interfaz**: es el espacio gráfico y de diseño de mediación y diálogo entre la persona y la tecnología.
+- **Usabilidad y experiencia de usuario (UX)**: facilidad, intuición y diseño centrado en el usuario para que la interacción sea sencilla.
+- **Diseño**: importancia del color, la forma y la belleza como elemento diferencial del producto interactivo.
+- **Siempre deja rastro**: toda interacción digital genera una **huella digital** que alimenta el [[Big Data]] (lo que nos hace vulnerables y susceptibles de predicción).
 - **Usuario activo**: frente al espectador pasivo de los medios de masas tradicionales, el sujeto participa y decide.
 - **Contenido generado por los usuarios**: las personas producen, comparten y modifican mensajes.
 
@@ -38,8 +38,10 @@ Retomando la distinción clásica de **Tomás de Aquino**, el temario diferencia
 
 El filósofo **Josef Pieper** establece una distinción paralela entre instruirse y formarse:
 
-- **Instrucción (especialización)**: *«se caracteriza porque se dirige a una parte especial del hombre y a un sector del mundo»*. Resuelve problemas concretos dentro de un campo acotado (el ingeniero, el matemático).
-- **Formación**: *«la formación tiene como fin la totalidad. Persona formada es aquella que sabe lo que pasa en el mundo tomado en su totalidad»*. Es propia de las humanidades y del enfoque integral de la Comunicación Interactiva.
+- **Instrucción (especialización)**: *«se caracteriza porque se dirige a una parte especial del hombre y a un sector del mundo»*. Visión más propia de la **Formación Profesional**, especializada en resolver problemas concretos dentro de un campo acotado (el ingeniero, el matemático).
+- **Formación**: *«la formación tiene como fin la totalidad. Persona formada es aquella que sabe lo que pasa en el mundo tomado en su totalidad»*. Es la finalidad propia de la **Universidad** (la totalidad del ciudadano), las humanidades y el enfoque integral de la Comunicación Interactiva.
 
 ### El cruce de caminos y los estudios del valor añadido
-El plan de estudios de Comunicación Interactiva busca una **mirada holística y totalizadora** que combine **artes liberales** y **artes serviles**. Su metáfora visual es el **«cruce de caminos»** presentado por **Steve Jobs** en Apple: situarse en la intersección entre ***Technology*** (tecnología) y ***Liberal Arts*** (artes liberales / humanidades), uniendo la capacidad técnica con el diseño, la ética y el pensamiento humanístico para crear productos de alto **valor añadido**.
+El plan de estudios de Comunicación Interactiva busca una **mirada holística y totalizadora** que combine **artes liberales** y **artes serviles** (pensamiento, razonamiento y aplicación práctica: diseñar, programar y satisfacer). Su metáfora visual es el **«cruce de caminos»** presentado por **Steve Jobs** en Apple: situarse en la intersección entre ***Technology*** (tecnología) y ***Liberal Arts*** (artes liberales / humanidades).
+
+- **Los estudios del valor añadido**: no basta con fabricar un objeto puramente funcional que resuelva un problema práctico (como un teléfono que solo sirve para llamar); el **valor añadido** consiste en crear productos que satisfacen nuestras necesidades y, al mismo tiempo, generan una **conexión emocional** gracias a su belleza, estética y diseño.

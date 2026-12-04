@@ -72,13 +72,13 @@ Frente al críptico **MS-DOS** (basado en comandos en inglés) y al **Xerox Star
 
 ### Valor añadido y márgenes de beneficio
 A diferencia de la electrónica convencional de gran consumo (donde cadenas como MediaMarkt operan con márgenes del 3-4 %), Apple apuesta por el **valor añadido** y la deseabilidad derivada de la innovación:
-- Sus teléfonos alcanzan de media precios **superiores a cinco veces su coste** de fabricación y ensamblaje (por ejemplo, el iPhone 5C de 32 GB costaba 135 € producirlo y se vendía a 699 €; el iPhone 5S de 64 GB costaba 154 € y se vendía a 899 €), mientras que el producto con menor margen fue el iPad Mini (140 € de coste frente a 329 € de PVP), demostrando que Apple prioriza el beneficio y la exclusividad frente a competir por precio.
+- Sus teléfonos alcanzan de media precios **superiores a cinco veces su coste** de fabricación y ensamblaje (por ejemplo, el iPhone 5C de 32 GB costaba 135 € producirlo y se vendía a 699 €; el iPhone 5S de 64 GB costaba 154 € y se vendía a 899 €), mientras que el producto con menor margen fue el iPad Mini (140 € de coste frente a 329 € de PVP), demostrando que Apple prioriza el beneficio y la exclusividad frente a competir por precio. En clase se citó el dato de los **112 000 millones de dólares de beneficio anual de Apple en 2025**, una cifra comparable a los Presupuestos Generales del Estado en España.
 
 ### Estética: sencillez frente al barroquismo
 - Principio rector: *«La sencillez es la máxima sofisticación»*.
 - **Influencias estéticas**:
-	- **Bauhaus y Braun** (*«menos pero mejor»*): electrodomésticos sencillos, funcionales y blancos/crema (como la batidora Braun), en contraste radical con el diseño **barroco** y sobrecargado de luces de la **Sony** de los años 90.
-	- **Issey Miyake**: diseñador minimalista japonés, amigo de Jobs y autor de sus célebres jerséis negros de cuello medio.
+	- **Bauhaus y Braun** (*«menos pero mejor»*): electrodomésticos sencillos, funcionales y blancos/crema (como la batidora Braun de un solo botón), en contraste radical con el diseño **barroco** y sobrecargado de luces de la **Sony** de los años 90 (que pasó de liderar en televisores Trinitron y audio a centrarse hoy en cámaras profesionales y PlayStation).
+	- **Issey Miyake**: diseñador minimalista japonés, amigo de Jobs y autor de su uniforme personal (vaqueros y sus célebres jerséis negros de cuello vuelto/medio, de los que le envió 300 unidades iguales).
 	- **Budismo zen**: estética depurada y **unidad holística de diseño** entre todos los productos (por ejemplo, mantener el mismo radio de curvatura en las esquinas de Mac, iPad e iPhone).
 
 ### Lisa (1983) frente a Macintosh (enero de 1984)
@@ -100,7 +100,7 @@ Apple encargó a Microsoft el desarrollo de aplicaciones de oficina con acuerdo 
 Finalmente pactaron: Apple cedió a Microsoft licencia para usar sus presentaciones gráficas en Windows, y a cambio Microsoft continuó desarrollando **Word** y **Excel** para Mac.
 
 ### Expulsión de Apple, NeXT y Pixar (1985-1997)
-- Tras ser expulsado por el CEO fichado de Pepsi, Apple entra en declive al traicionar el principio de exclusividad: lanza decenas de modelos casi indistinguibles y vende licencias para fabricar **clónicos de Mac** por solo **80 dólares** por unidad.
+- Tras ser expulsado por el CEO **John Sculley** (fichado de Pepsi), Apple entra en declive al traicionar el principio de exclusividad: lanza decenas de modelos casi indistinguibles y vende licencias para fabricar **clónicos de Mac** por solo **80 dólares** por unidad.
 - Fuera de Apple, Jobs crea **NeXT** (un ordenador técnicamente sobresaliente, pero fracaso comercial) y adquiere la división gráfica de Lucasfilm para fundar **Pixar**, combinando computación 3D y creatividad artística en películas y cortos de éxito.
 
 ### Regreso y relanzamiento (1997)
@@ -143,3 +143,14 @@ A partir del siglo XVIII, el paradigma científico lineal (causa y efecto) separ
 | Simplificación | Complejidad |
 | Aislado e independiente | Holístico, totalizador e interconectado |
 | Inanimado | Animado |
+
+---
+# Esquema de repaso rápido para examen
+
+| Eje temático | Ideas clave y autores / conceptos |
+| :--- | :--- |
+| **Filosofía Apple** | Cruce entre **Tecnología** y **Artes Liberales**; visión holística/sistémica (budismo zen, Oriente) frente al pensamiento lineal occidental. |
+| **Comunicación y marca** | **Aura** (Walter Benjamin) como vínculo emocional; **Empatía, Concentración y Atribución**; narrativa de **rebeldía** (*1984*, Ridley Scott, *Think Different*). |
+| **Origen de la GUI** | **Xerox PARC** y **Alan Kay** (1970-1981): ventanas, iconos, ratón, mapa de bits, Smalltalk, *Dynamobook* (simulación de medios) + vías de **Jean Piaget** (cinestésica, icónica, simbólica). |
+| **Diseño e innovación** | Sencillez (*«máxima sofisticación»*), **Bauhaus / Braun**, **Issey Miyake**, **Jony Ive**; innovación = comercializar lo nuevo y generar alto valor añadido. |
+| **Hitos históricos** | Fundación (1975-77) -> Apple II -> visita Xerox PARC (1979) -> Lisa (1983) -> Macintosh (1984) -> Windows (1985) y salida de Jobs -> NeXT / Pixar -> regreso (1997), fin de clónicos y *Think Different* -> iMac (1998), iTunes/iPod (2001), Apple Store e iPhone (*The One Device*). |

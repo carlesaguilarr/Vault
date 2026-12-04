@@ -3,7 +3,9 @@
 En Internet —por ejemplo, en cualquier servicio de Meta como Facebook, Instagram o incluso WhatsApp— cada persona es al mismo tiempo **productora de información** y **receptora de información**. En la televisión tradicional esto no ocurría: salvo que se fuese propietario del canal o periodista, no era posible producir contenidos televisivos. Hoy todos estamos interconectados en esa **red sistémica** que es Internet.
 
 - **Mente occidental y modelo unidireccional**: la mente occidental generó una forma de pensar lineal y unidireccional, así como artefactos acordes con ella (prensa, radio y televisión), cuya información circulaba en una sola dirección. Para explicarlos surgió el **[[Paradigma de Lasswell]] (1948)** (emisor -> canal -> contenidos/programas -> audiencia), donde la capacidad de interacción era mínima.
-- **[[Concepción sistémica]] (visión oriental)**: en Internet la capacidad de interacción es **total**. Funciona como un sistema interconectado donde unos influyen en otros y todos pueden emitir y recibir información simultáneamente.
+- **[[Concepción sistémica]] (visión oriental)**: en Internet la capacidad de interacción es **total**. Funciona como un sistema interconectado donde los elementos no son independientes, sino que se influyen mutuamente (como ocurre en los **fallos sistémicos**, donde una crisis o accidente grave rara vez responde a una única causa aislada).
+	- *Contexto histórico (California, años 60 y 70)*: el desarrollo tecnológico en Berkeley, Stanford, San Francisco y Silicon Valley coincidió con la **contracultura *hippie*** (*«Haz el amor y no la guerra»*), la experimentación introspectiva (LSD) y un fuerte interés por las filosofías orientales, el yoga y la meditación.
+	- *Multiplicidad frente a unidad (los Upanishads)*: frente al monoteísmo lineal occidental (un único Dios, una única verdad lineal), la tradición oriental concibe la realidad como multiplicidad interconectada —ilustrada en clase con la **estatua hindú de los *Upanishads*** de múltiples cabezas y brazos formando parte de una misma realidad—.
 
 > [!info] **El «ADN» cultural de Internet**
 > Las cuatro bases filosóficas e intelectuales que conforman la estructura cultural de Internet son el **protestantismo**, el **funcionalismo**, la **cultura *hacker*** y la **visión oriental** (concepción sistémica).
@@ -12,9 +14,9 @@ En Internet —por ejemplo, en cualquier servicio de Meta como Facebook, Instagr
 # La cultura protestante y su cosmovisión
 
 ### Origen histórico y expansión geográfica
-El protestantismo surge en los años 20 del siglo XVI (1522-1523) como una contestación y escisión frente al catolicismo gobernado desde Roma por el papa. Fue iniciado por **Martín Lutero** y continuado por **Juan Calvino** (quien originó otra corriente dentro del protestantismo).
+El protestantismo surge a comienzos del siglo XVI con la Reforma iniciada por **Martín Lutero** (**1517**, consolidada en los años 1522-1523) y continuada por **Juan Calvino** (quien originó el calvinismo) como contestación y escisión frente al catolicismo gobernado desde Roma por el papa.
 
-Se adoptó inicialmente en el norte de Europa —Suiza (Ginebra), parte de Alemania (que entonces formaba parte del Imperio español), los países escandinavos, Holanda y el Reino Unido (con una Iglesia propia, también protestante)— y llegó a Norteamérica con los primeros pobladores de las colonias iniciales del norte (zona de Nueva York), arribados en el barco ***Mayflower***.
+Se adoptó inicialmente en el norte de Europa —Suiza (Ginebra), parte de Alemania (que entonces formaba parte del Imperio español), los países escandinavos, Holanda y el Reino Unido (con una Iglesia propia, también protestante)— y llegó a Norteamérica con los primeros pobladores puritanos arribados en el barco ***Mayflower* (1620)** (zona de Nueva York), trasladando estos valores de esfuerzo, individualismo y pragmatismo a EE. UU.
 
 ### Libre interpretación de la Biblia, individualismo y predestinación
 Cambiar de religión no modifica únicamente la fe, sino toda la **cosmovisión** (la política, la sociedad, las costumbres, la familia y la economía):
@@ -30,7 +32,7 @@ Cambiar de religión no modifica únicamente la fe, sino toda la **cosmovisión*
 La tradición protestante fomenta una concepción de la privacidad distinta a la de los países hispanos o del sur de Europa, resumida en la idea de que *«como no estoy haciendo nada malo, que vean lo que quieran»*.
 
 > [!info] Datillo
-> Esta actitud cultural se refleja de forma cotidiana en la ausencia de persianas en las viviendas de países protestantes como Holanda o Estados Unidos, donde es habitual ver el interior de las casas desde la calle.
+> Esta actitud cultural se refleja de forma cotidiana en la ausencia de persianas en las viviendas de países protestantes como Holanda (Ámsterdam) o Estados Unidos, donde es habitual ver el interior de las casas desde la calle. En clase se resumió esta ética en tres ideas: **«Dios lo sabe todo»**, **«No tengo nada que ocultar»** y **«Vivir como un monje o una monja»**.
 
 - **Privacidad cero en el ADN de Internet**: como Internet y las principales empresas tecnológicas occidentales nacen en Estados Unidos, esta mentalidad forma parte del ADN de sus servicios. Si dependiera exclusivamente de las plataformas, la privacidad sería nula.
 - **Vigilancia constante**: las tecnológicas recopilan continuamente nuestros datos personales —visitas a perfiles, actividad, *cookies*— para ofrecer publicidad, productos y contenidos personalizados que nos retengan más tiempo y aumenten sus beneficios. **Nos están vigilando constantemente**, incluso cuando no realizamos acciones visibles como poner un «corazoncito».
