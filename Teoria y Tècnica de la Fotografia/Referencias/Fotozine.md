@@ -4,4 +4,4 @@ Publicación fotográfica **autoeditada** con fotografías ordenadas con ritmo p
 - **Edición visual (John Szarkowski)**: exige **seleccionar**, **ordenar** y construir **elipsis** entre imágenes.
 - Constituye el **Trabajo Final individual (35 %)** de la asignatura.
 
-*Aparece en:* [[0 Introducción, Evaluación y Prácticas del Curso]], [[8 El Fotozine y la Curaduría Fotográfica]].
+*Aparece en:* [[8 El Fotozine y la Curaduría Fotográfica]].
