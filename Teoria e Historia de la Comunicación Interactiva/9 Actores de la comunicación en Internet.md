@@ -104,13 +104,13 @@ Como negocio nativo de Internet, Google se financia mediante publicidad a travé
 
 1. **Somos nosotros quienes damos forma a nuestra red**:
 	- Nos agrupamos siguiendo el criterio de **[[Homofilia|homofilia]]** (tendencia a unirnos con personas similares a nosotros).
-	- Elegimos con cuántas personas nos conectamos (consentimiento) y modificamos cómo se articulan nuestros círculos familiares o de amistad.
+	- Elegimos con cuántas personas nos conectamos (consentimiento), **qué compartir** y cómo se articulan nuestros círculos familiares o de amistad.
 	- Controlamos nuestra posición: colocarnos en los **márgenes** (perfil bajo) o en el **centro** (siendo activos presentando a amigos entre sí).
 2. **Nuestra red nos da forma a nosotros**:
-	- La posición que ocupamos nos condiciona (por ejemplo, diferencias atribuidas al orden entre hermanos mayores y menores).
-	- Formar parte de redes muy conectadas —como los **colegios de élite** o la red de graduados de universidades como la **Universidad del Sur de California (USC)**, donde los estudiantes pagan unos 48 000 dólares al año y acumulan hasta 300 000 de deuda pese a contar con docentes o equipos equiparables a una pública como la **UAB**— aporta tanto **contactos decisivos** (prácticas, empleo) como una **conciencia de grupo** y narrativa de éxito compartida, aunque situarse en el centro también expone más a los cambios en la red.
+	- La posición que ocupamos nos condiciona (por ejemplo, diferencias atribuidas al orden entre hermanos mayores y menores, como la tesis —señalada en clase como discutible— de que los **cocientes intelectuales de los hermanos mayores son superiores** a los de los segundos).
+	- Formar parte de redes muy conectadas —como los **colegios de élite** o la red de graduados de universidades como la **Universidad del Sur de California (USC)**, donde los estudiantes pagan unos 48 000 dólares al año y acumulan hasta 300 000 de deuda pese a contar con docentes o equipos equiparables a una pública como la **UAB**— **reduce el número de pasos** en la red y aporta tanto **contactos decisivos** (prácticas, empleo) como una **conciencia de grupo** y narrativa de éxito compartida, aunque situarse en esa posición central también expone más a sufrir los cambios en la red.
 3. **Nuestros amigos influyen en nosotros**:
-	- Rasgo antropológico de **imitación** y empatía vinculado a las **neuronas espejo**: imitamos gestos, visiones del mundo y hábitos (estudiar más, beber más alcohol) y nos **contagiamos estados de ánimo** (la felicidad y el optimismo, o el pesimismo).
+	- Rasgo antropológico de **imitación** y empatía vinculado a las **neuronas espejo**: imitamos gestos, **estética**, **tics o *stims* vocales**, visiones del mundo y hábitos (estudiar más, beber más alcohol) y nos **contagiamos estados de ánimo** (la felicidad y el optimismo, o el pesimismo).
 4. **Los amigos de nuestros amigos también nos influyen**:
 	- **Tendencia hiperdiádica**: la influencia traspasa los lazos directos y viaja a través de conversaciones y conductas hasta personas a las que ni siquiera conocemos.
 5. **La red tiene vida propia**:

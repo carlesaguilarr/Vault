@@ -11,19 +11,23 @@ Antes de la expansión de Internet, la comunicación a distancia estaba dominada
 - Ted Nelson y el concepto de [[Hipertexto]] (1965): Término acuñado formalmente por Ted Nelson en 1965 (junto con el concepto de *hiperlink* o enlace) para definir un texto que remite o conecta con otros textos. ¿Qué aporta el enlace (*link*) a la lectura?
 	1. **Ruptura de la linealidad**: frente al discurso lineal del libro físico (donde para llegar a la página 4 hay que pasar antes por la 1, 2 y 3 siguiendo el camino del autor), el discurso hipertextual permite saltar directamente a otra página o sitio web sin orden fijo.
 	2. **«Tercera dimensión» (profundidad)**: la lectura en papel es bidimensional (página tras página); al pulsar un enlace se accede a una dimensión de profundidad hacia otra capa o categoría de información.
-	3. **Cercanía al pensamiento humano**: mientras la articulación del lenguaje es lineal, la mente humana piensa de forma **asociativa y circular**. El hipertexto imita cómo conectamos ideas mentalmente. Como señalaba Tim Berners-Lee: *"Un ordenador tiene la habilidad de vincular fragmentos de datos al azar"*. (*Ted Nelson desarrolló estas ideas en su visionario Proyecto Xanadu, concibiendo una red universal de literatura interconectada*).
+	3. **Cercanía al pensamiento humano**: mientras la articulación del lenguaje es lineal, la mente humana piensa de forma **asociativa y circular**. El hipertexto imita cómo conectamos ideas mentalmente y marca el salto del soporte físico (como el **CD-ROM**) a la **página web en la nube**. Como señalaba Tim Berners-Lee: *"Un ordenador tiene la habilidad de vincular fragmentos de datos al azar"*. (*Ted Nelson desarrolló estas ideas en su visionario Proyecto Xanadu, concibiendo una red universal de literatura interconectada*).
 
 ---
 # El Nacimiento de Internet: ARPANET y la Conmutación de Paquetes
 ### ARPANET (1969) y la arquitectura sin centro
-Creado bajo el paraguas del Departamento de Defensa de EE. UU. e impulsado por universidades y centros de investigación (UCLA, Stanford, UC Santa Barbara, MIT, Utah), ARPANET nació en 1969 como una red experimental. Su característica clave era ser una **red descentralizada (sin nodo «jefe» ni centro único)**: cada nodo se une a varios otros, de modo que si un enlace falla, los datos buscan rutas alternativas automáticamente.
+Creado bajo el paraguas del Departamento de Defensa de EE. UU. e impulsado por universidades y centros de investigación (UCLA, Stanford, UC Santa Barbara, MIT, Utah), ARPANET nació en 1969 como una red experimental. Su característica clave era ser una **red descentralizada (sin nodo «jefe» ni centro único)**: cada nodo se une a varios otros, de modo que si un enlace falla, los datos buscan rutas alternativas automáticamente. Este mismo principio distribuido sigue vigente hoy: grandes servicios como **Google** no operan con un único servidor, sino con **múltiples servidores distribuidos** por todo el mundo.
 
 ### La Conmutación de paquetes (*Packet Switching*)
 Basada en los principios desarrollados por Paul Baran y Donald Davies, en la [[Conmutación de paquetes|conmutación de paquetes]] la información no ocupa una línea fija como la telefonía tradicional. En su lugar, los mensajes se trocean en pequeños paquetes a los que se les añaden el remitente y el destino. Cada paquete viaja de forma independiente según el tráfico de los *routers* y todos se reordenan al llegar al nodo de destino.
 
 ### Primeros servicios e interconexión (TCP/IP)
 - En 1971 se realiza la primera transferencia de ficheros (FTP) y en 1973 el correo electrónico (creado por Ray Tomlinson) ya representaba **3/4 partes (75 %)** del tráfico de ARPANET.
-- Para interconectar redes con tecnologías heterogéneas (por cable, radio PRnet o satélite SATnet), entre 1973 y 1983 (protocolo diseñado en 1974) se desarrolló el estándar universal **TCP/IP** basado en la filosofía **«*best effort*»** (la red hace su mejor esfuerzo por entregar la información y, si un paquete se pierde, se vuelve a transmitir lo antes posible). ARPANET se desmanteló finalmente en 1990 para dar paso a la red global actual.
+- Para interconectar redes con tecnologías heterogéneas (por cable, radio PRnet o satélite SATnet), entre 1973 y 1983 (protocolo diseñado en 1974) se desarrolló el estándar universal **TCP/IP** basado en la filosofía **«*best effort*»** (la red hace su mejor esfuerzo por entregar la información y, si un paquete se pierde, se vuelve a transmitir lo antes posible) y en **tres principios arquitectónicos**:
+	1. **Cada red se mantendría sin cambios internos** para poder conectarse.
+	2. Las distintas redes quedarían **interconectadas mediante *routers***.
+	3. Operaría **sin control global** centralizado.
+	ARPANET se desmanteló finalmente en 1990 para dar paso a la red global actual.
 - *Carácter del primer Internet*: era **diacrónico y complejo**; no existía un espacio virtual permanente donde guardar contenidos para el público general, sino que servía sobre todo para comunicar o transferir ficheros entre especialistas.
 
 ---
@@ -48,7 +52,7 @@ Basada en los principios desarrollados por Paul Baran y Donald Davies, en la [[C
 ---
 # Diferencia entre Internet y la Web, e Impacto Cultural
 
-**Internet vs. World Wide Web**: no son sinónimos. **Internet** es la infraestructura física y de red subyacente (la arquitectura original). La **WWW** es el sistema hipertextual y multimedia que funciona sobre Internet y que permitió su uso masivo.
+**Internet vs. World Wide Web**: no son sinónimos. **Internet** es la infraestructura física y de red subyacente (la arquitectura original). La **WWW** es el sistema hipertextual y multimedia que funciona sobre Internet, permitió su uso masivo y constituye la base de las páginas web e **inspira también a las aplicaciones** actuales.
 
 ### Cuadro comparativo de examen
 

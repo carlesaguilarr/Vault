@@ -2,7 +2,7 @@ Etimológicamente significa «comunicar a distancia». Introduce la transmisión
 
 La clave que define si un fenómeno es telecomunicación reside en la **distancia física** entre el emisor/medio y el receptor:
 - **No es telecomunicación**: ver una película en el cine o en un soporte físico (CD/DVD), porque el soporte está físicamente junto al espectador.
-- **Sí es telecomunicación**: consumir contenidos mediante plataformas de *streaming*, ya que el medio se encuentra alojado en un servidor a distancia.
+- **Sí es telecomunicación**: consumir contenidos mediante plataformas de *streaming* (así como plataformas audiovisuales a distancia como Instagram, YouTube o TikTok, que en sentido conceptual —«ver desde lejos»— son también televisión), ya que el medio se encuentra alojado en un servidor a distancia.
 
 En los años 90, el sector de las telecomunicaciones (tradicionalmente ligado a la telefonía en régimen de monopolio) se integró con los medios y la informática mediante la [[Convergencia|convergencia]].
 
