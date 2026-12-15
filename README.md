@@ -18,7 +18,7 @@ Repositorio en formato **Obsidian** que reúne apuntes estructurados, fichas con
 | **`Introducció a l'Algoritmica`** | Temas 1–10 (arquitectura, redes, seguridad, algoritmia y programación), guía de diagramas de flujo y pseudocódigo, y glosario de `Referencias/`. |
 | **`Teoria e Historia de la Comunicación Interactiva`** | Temas 0–10, notas de lectura (*En el enjambre*), criterios de estudio (`_comoaprovar.md`) y glosario de `Referencias/`. |
 | **`Teoria y Tècnica de la Fotografia`** | Temas 1–8 (fundamentos, exposición, historia, composición, iluminación, digital, posfotografía y fotozine), guía de *Sobre la fotografía* (Susan Sontag) y `Referencias/`. |
-| **`Teoria y Tècnica del Disseny`** | Apuntes de la asignatura *(en desarrollo)*. |
+| **`Teoria y Tècnica del Disseny`** | Temas 1–5 ilustrados (tipografía, teoría del color, grafismo infográfico, UX/usabilidad y las 10 heurísticas de Jakob Nielsen, y accesibilidad web) y glosario de `Referencias/`. |
 | **`Guies de supervivència`** | Guías visuales y material práctico de apoyo (diagramas de flujo, etc.). |
 
 ---
