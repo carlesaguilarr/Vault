@@ -1,5 +1,3 @@
-> [!note] **Bloques 1 y 3 · Clase 3** — Hitos históricos de la fotografía y poéticas de la mirada.
-
 # Impacto social, científico y cultural de la fotografía
 
 Más allá de la técnica, la aparición de la fotografía supuso una transformación profunda en el modo de mirar y representar el mundo:

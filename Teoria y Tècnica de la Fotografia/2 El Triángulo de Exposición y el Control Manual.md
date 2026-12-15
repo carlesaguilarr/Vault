@@ -1,5 +1,3 @@
-> [!note] **Bloque 2 · Clase 2** — Técnica fotográfica: exposición y control manual.
-
 # Exposición equivalente y decisión creativa
 
 Exponer correctamente consiste en entregar al sensor o película la cantidad exacta de luz que requiere la escena, ni más ni menos. Sin embargo, **no existe una única exposición correcta**, sino una familia de combinaciones equivalentes (**ley de reciprocidad / variedad de caminos**) entre tres controles interconectados: **apertura**, **velocidad de obturación** e **ISO** (el **[[Triángulo de exposición|triángulo de exposición]]**).

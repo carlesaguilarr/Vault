@@ -1,5 +1,3 @@
-> [!note] **Tema 5 · Accesibilidad Web** — Discapacidades, tecnologías asistivas, marco legal España/UE, estándares W3C/WAI (WCAG 2.2, ATAG, UAAG) y barreras con soluciones de diseño.
-
 # Qué es la accesibilidad web y a quién beneficia
 
 La **[[Accesibilidad web y principios POUR|accesibilidad web]]** consiste en diseñar y desarrollar sitios web, contenidos e interfaces para que puedan ser **percibidos, comprendidos y utilizados** por el mayor número posible de personas, incluidas aquellas con alguna discapacidad. Como formuló el creador de la [[World Wide Web]], **Tim Berners-Lee**:

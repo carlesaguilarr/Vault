@@ -1,5 +1,3 @@
-> [!note] **Tema 1 · Tipografía** — Historia, anatomía, clasificación, selección, jerarquía visual y composición legible.
-
 # Qué es la tipografía y cuál es su propósito
 
 La palabra **tipografía** procede de dos términos griegos: *typos* (golpe, marca o forma) y *graphia* (cualidad de escribir). La Real Academia Española recoge dos acepciones: «modo o estilo en que está impreso un texto» y «clase de tipos de imprenta». Sin embargo, en el diseño visual y digital contemporáneo la tipografía es mucho más que elegir un tipo de letra: es la herramienta que **da forma visible al lenguaje**, organiza la lectura y transmite tono, identidad y jerarquía.

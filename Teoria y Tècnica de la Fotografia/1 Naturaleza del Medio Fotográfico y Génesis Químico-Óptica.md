@@ -1,5 +1,3 @@
-> [!note] **Bloque 1 · Clases 1 y 2** — Repaso conceptual, analogía visual, naturaleza del medio y evolución histórico-técnica.
-
 # La analogía visual: puente hacia la técnica fotográfica
 
 La **[[Analogía visual|analogía visual]]** es la herramienta compositiva y conceptual que conecta dos imágenes mediante un nexo común, permitiendo reinterpretar una obra existente proyectándola sobre una nueva captura.

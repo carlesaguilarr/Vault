@@ -1,5 +1,3 @@
-> [!note] **Tema 2 · Teoría del Color** — Percepción relativa, psicología cultural, modelos cromáticos, armonías, construcción de paletas y contraste accesible.
-
 # Percepción y relatividad del color (Josef Albers)
 
 El color no existe en la experiencia humana como un dato físico aislado, sino como un fenómeno perceptivo dinámico. Como enseñó **Josef Albers** (1888–1976) —profesor de la Bauhaus, pionero del *Op-art* y autor de la obra fundamental *The Interaction of Color* (1963)—:

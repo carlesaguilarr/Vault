@@ -1,5 +1,3 @@
-> [!note] **Bloques 2 y 3 · Clase de Iluminación** — Fundamentos físicos de la luz y esquemas de retrato y producto.
-
 # La luz como materia prima escultórica
 
 La luz es la materia prima que define **volumen, textura y atmósfera** en fotografía. Puede trabajarse en tres grandes entornos:

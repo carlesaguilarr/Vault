@@ -1,5 +1,3 @@
-> [!note] **Tema 4 · UX, Usabilidad y Heurísticas** — Diseño Centrado en el Usuario, atributos de usabilidad, las 10 heurísticas de Jakob Nielsen, elementos de interfaz y métodos de evaluación.
-
 # Qué es la Experiencia de Usuario (UX)
 
 La **[[Experiencia de usuario (UX)|Experiencia de Usuario (UX)]]** abarca la percepción global que una persona tiene antes, durante y después de interactuar con un producto digital o servicio. Como define la consultora **Nielsen Norman Group** (fundada en **1998** por **Jakob Nielsen**, creador de las 10 heurísticas de usabilidad, y **Don Norman**, pionero del Diseño Centrado en el Usuario y autor de *The Design of Everyday Things*):

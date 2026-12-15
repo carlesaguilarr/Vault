@@ -1,5 +1,3 @@
-> [!note] **Tema 3 · Grafismo Infográfico** — Visualización de información, planificación, anatomía gráfica, principios de la Gestalt, sistemas de retículas e infografía web.
-
 # Qué es el grafismo infográfico y cuál es su propósito
 
 La palabra **infografía** surge de la unión de *info* (información) + *grafía* (gráfico informativo). El diccionario **Oxford** la define como *«la representación visual de información y datos»*, y **Mario Kanno** (*Infografe*, 2013) como *«la práctica de combinar estratégicamente texto e imágenes para mejorar la comunicación»*.

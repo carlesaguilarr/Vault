@@ -1,6 +1,3 @@
-> [!note] **Bloque 4 · Lectura de examen** — *Sobre la fotografía* (Susan Sontag): visión general, mapa enlazado por ensayos, puntos fuertes y conceptos clave.
-> *Edición de referencia*: Susan Sontag, *Sobre la fotografía*, trad. de Carlos Gardini revisada por Aurelio Major, México, Alfaguara, 2006 (título original: *On Photography*, 1977; ensayos publicados originalmente en *The New York Review of Books* entre 1973 y 1977, p. 6). Todos los números de página remiten a esta edición.
-
 # Tesis general de la obra
 
 En *Sobre la fotografía*, **Susan Sontag** sostiene que la invención de la cámara cambió la conciencia moderna y nuestra relación con la realidad. La fotografía **no es un espejo neutral**: es una herramienta de **apropiación** (*«Fotografiar es apropiarse de lo fotografiado»*, p. 16), de **control** (vigilancia, archivo, información) y de **estetización** (la cámara tiende a embellecer todo lo que toca).

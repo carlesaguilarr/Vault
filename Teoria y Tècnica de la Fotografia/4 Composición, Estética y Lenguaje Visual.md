@@ -1,5 +1,3 @@
-> [!note] **Bloque 3 · Clase 4** — Composición, estética, sintaxis visual y edición gráfica.
-
 # La mirada fotográfica y la toma de decisiones
 
 La fotografía no es una copia pasiva de la realidad, sino un proceso activo donde el fotógrafo interpreta lo que ve y toma decisiones conscientes. Componer marca el salto desde el control técnico de la luz hacia la **construcción estética y discursiva de la imagen**:

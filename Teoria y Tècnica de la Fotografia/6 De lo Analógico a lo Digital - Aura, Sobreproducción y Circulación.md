@@ -1,5 +1,3 @@
-> [!note] **Bloque 4 · Clase 7** — Salto de la fotografía analógica a la digital (véase también la guía de lectura [[9 Sobre la fotografía (Susan Sontag)]]).
-
 # La fotografía analógica: materialidad, aura y memoria
 
 La transición de lo analógico a lo digital no es solo un cambio de herramienta, sino una ruptura ontológica y cultural profunda en la naturaleza de la imagen y su función social. Como anticipó **Paul Valéry** (citado por **Walter Benjamin** en *La obra de arte en la época de su reproductibilidad técnica*, 1936), la tecnología moderna altera nuestra percepción básica de la materia, el espacio y el tiempo.

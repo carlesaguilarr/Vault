@@ -1,5 +1,3 @@
-> [!note] **Bloque 6 · Clase 11** — Curaduría fotográfica y proyecto final editorial.
-
 # El fotozine: definición, rasgos y diferencia con el fotolibro
 
 El **[[Fotozine]]** es un fanzine o **publicación autoeditada de fotografías ordenadas con ritmo** para contar algo o transmitir una idea, donde el texto se reduce como máximo a un título y palabras sueltas.

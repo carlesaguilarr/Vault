@@ -1,5 +1,3 @@
-> [!note] **Bloque 5 · Clases 8 y 9** — Fotografía contemporánea: posfotografía, inteligencia artificial, performatividad y análisis de hábitos fotográficos.
-
 # La imagen digital, la IA y la imagen pobre (Clase 8)
 
 En la era de la **[[Posfotografía|posfotografía]]**, la fotografía deja de ser una huella química continua sobre un soporte físico para convertirse en una **combinación numérica** traducida por un dispositivo (una [[Imagen técnica|imagen técnica]]):
